@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "1771509486565",
+    "username": "finaltest",
+    "email": "final@test.com",
+    "password": "$2a$10$GhoViEwj3SaIztHwvfq6BODwAksOCXypdnAbwu8tIkK2fua0KLloO",
+    "savedShows": []
+  },
+  {
+    "_id": "1771509543662",
+    "username": "mithu",
+    "email": "mim22cs@cmrit.ac.in",
+    "password": "$2a$10$RcAYiSK0LWHL7Jv9PWxehOVLIp7COfbwrIk/mw5GlR4wNg5zrbqhW",
+    "savedShows": []
+  },
+  {
+    "_id": "1771511549034",
+    "username": "sanjana",
+    "email": "sana22cs@cmrit.ac.in",
+    "password": "$2a$10$RB/APoiawupfl9FI/MTEWeWAIbIXaxRsQCyUenM7SbEefWKTejfk2",
+    "savedShows": []
+  },
+  {
+    "_id": "1771517253430",
+    "username": "vilas",
+    "email": "vipa22cs@cmrit.ac.in",
+    "password": "$2a$10$4MG8nMj7XoE9ncj2LWzMYuMLBAhsLr6t5oKO/R6bFMAmwFxXbw8DO",
+    "savedShows": []
+  }
+]
