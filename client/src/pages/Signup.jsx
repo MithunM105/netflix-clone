@@ -20,7 +20,7 @@ const Signup = () => {
         }
 
         try {
-            await axios.post('http://localhost:5000/api/auth/register', {
+            await axios.post('https://netflix-clone-3-1umz.onrender.com/api/auth/register', {
                 username,
                 email,
                 password,
