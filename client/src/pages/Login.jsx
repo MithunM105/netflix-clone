@@ -12,15 +12,31 @@ const Login = () => {
         e.preventDefault();
         setError('');
         try {
-            const response = await axios.post('https://netflix-clone-3-1umz.onrender.com', {
-                email,
-                password,
-            });
+            // ✅ Correct backend login endpoint
+            const response = await axios.post(
+                'https://netflix-clone-3-1umz.onrender.com/api/auth/login',
+                {
+                    email,
+                    password,
+                }
+            );
+
+            // Store user data locally
             localStorage.setItem('user', JSON.stringify(response.data));
+
+            // Navigate to home
             navigate('/');
         } catch (error) {
             console.log(error);
-            setError('Failed to log in. Please check your credentials.');
+            if (
+                error.response &&
+                error.response.data &&
+                error.response.data.message
+            ) {
+                setError(error.response.data.message);
+            } else {
+                setError('Failed to log in. Please check your credentials.');
+            }
         }
     };
 
@@ -44,6 +60,7 @@ const Login = () => {
                                 type='text'
                                 placeholder='Email or Username'
                                 autoComplete='username'
+                                required
                             />
                             <input
                                 onChange={(e) => setPassword(e.target.value)}
@@ -51,6 +68,7 @@ const Login = () => {
                                 type='password'
                                 placeholder='Password'
                                 autoComplete='current-password'
+                                required
                             />
                             <button className='bg-red-600 py-3 my-6 rounded font-bold'>
                                 Sign In
